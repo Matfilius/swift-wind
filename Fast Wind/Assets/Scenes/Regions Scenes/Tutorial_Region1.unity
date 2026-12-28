@@ -15306,7 +15306,7 @@ GameObject:
   - component: {fileID: 571073149}
   - component: {fileID: 571073148}
   m_Layer: 11
-  m_Name: ClimbablesP0
+  m_Name: ClimbablesP01/2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15718,7 +15718,7 @@ GameObject:
   - component: {fileID: 620896364}
   - component: {fileID: 620896363}
   m_Layer: 0
-  m_Name: Hazzards_SpikesP0
+  m_Name: Hazzards_SpikesP01/2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17276,7 +17276,7 @@ GameObject:
   - component: {fileID: 1797092125}
   - component: {fileID: 1797092124}
   m_Layer: 10
-  m_Name: Hazzards_CaltropsP0
+  m_Name: Hazzards_CaltropsP01/2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
