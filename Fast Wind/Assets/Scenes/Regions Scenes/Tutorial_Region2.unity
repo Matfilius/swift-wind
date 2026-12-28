@@ -134,7 +134,7 @@ GameObject:
   - component: {fileID: 231987469}
   - component: {fileID: 231987468}
   m_Layer: 6
-  m_Name: Ground1
+  m_Name: GroundZ03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
